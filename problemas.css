@@ -24,7 +24,7 @@ body {
 }
 
 .botao-inicio {
-    background-color: #ccffcc; 
+    background-color: #a5eda5; 
     border: 2px solid black;   
     padding: 10px 25px;
     font-size: 18px;
@@ -47,7 +47,7 @@ body {
 
 
 .fundo-verde-container {
-    background-color: #ccffcc;   
+    background-color: #a5eda5;   
     padding: 40px 20px;     
     display: flex;
     justify-content: center; 
